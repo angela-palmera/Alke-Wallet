@@ -1,0 +1,71 @@
+:root {
+    /* Color del botón */
+    --brand-pink: #f2b1b9; 
+    
+    /* Hover color */
+    --brand-pink-dark: #d498a0; 
+    
+    /* Color fondo - texto */
+    --bg-light: #fdfdfd;
+    --text-main: #4a4a4a;
+}
+
+body {
+    background-color: var(--bg-light);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+    color: var(--text-main);
+}
+
+.monto-input {
+    font-size: 3rem; 
+    font-weight: bold;
+    
+    border: none !important;
+    background: transparent !important;
+    outline: none !important;
+    box-shadow: none !important;
+    
+    width: 100%; 
+    padding: 0;
+    color: #000;
+}
+
+a.link-movimiento {
+    text-decoration: none !important;
+    color: #4a4a4a !important;
+    transition: all 0.3s ease;
+}
+
+a.link-movimiento:hover {
+    text-decoration: underline !important;
+    color: #000 !important;
+}
+}
+
+.monto-input::-webkit-outer-spin-button,
+.monto-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.btn-primary {
+    background-color: var(--brand-pink) !important;
+    border-color: var(--brand-pink) !important;
+    color: white !important; 
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    border: none;
+    width: 100%
+}
+
+.btn-primary:hover {
+    background-color: #e0a4ac !important;
+    cursor: pointer;
+}
+
+.card {
+    border: 1px solid #eee !important;
+    border-radius: 12px;
+    padding: 2rem;
+}
